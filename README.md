@@ -73,5 +73,10 @@ their original terms.
 
 ---
 
-<sub>Made by engineers 🩵</sub>
+<div align="center">
+
+Made with 💙 by engineers
+
+</div>
+
 
