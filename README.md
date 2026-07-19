@@ -45,7 +45,6 @@ to your phone, and open it to install.
 - **Android 12+**
 - 6 GB of RAM available for the app.
 - 6 GB of free storage.
-- iOS 16+ for the experimental iOS host app.
 
 ## 🔐 Privacy
 
